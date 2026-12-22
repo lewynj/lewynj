@@ -1,0 +1,95 @@
+<svg width="860" height="260" viewBox="0 0 860 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="areaFill" x1="0" y1="66" x2="0" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#1f6feb" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineStroke" x1="56" y1="0" x2="828" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect width="860" height="260" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="260" fill="#0d1117"/>
+
+    <!-- Header bar -->
+    <rect width="860" height="40" fill="#161b22" fill-opacity="0.85"/>
+    <line x1="0" y1="40" x2="860" y2="40" stroke="#21262d" stroke-width="1"/>
+    <circle cx="20" cy="20" r="3.5" fill="#38bdf8"/>
+    <text x="34" y="24" fill="#c9d1d9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">CONTRIBUTION_GRAPH // LAST 31 DAYS</text>
+    <text x="836" y="24" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">
+      <tspan fill="#6e7681">31D: </tspan><tspan fill="#38bdf8" font-weight="600">25</tspan>
+      <tspan fill="#6e7681">  ·  PEAK: </tspan><tspan fill="#a78bfa" font-weight="600">12/d</tspan>
+      <tspan fill="#6e7681">  ·  YEAR: </tspan><tspan fill="#3fb950" font-weight="600">34</tspan>
+    </text>
+
+    <!-- Gridlines & Y-axis labels -->
+    <line x1="56" y1="214.0" x2="828" y2="214.0" stroke="#30363d" stroke-width="1"/>
+    <text x="44" y="218.0" text-anchor="end" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">0</text>
+    <line x1="56" y1="177.0" x2="828" y2="177.0" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="44" y="181.0" text-anchor="end" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">3</text>
+    <line x1="56" y1="140.0" x2="828" y2="140.0" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="44" y="144.0" text-anchor="end" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">6</text>
+    <line x1="56" y1="103.0" x2="828" y2="103.0" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="44" y="107.0" text-anchor="end" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">9</text>
+    <line x1="56" y1="66.0" x2="828" y2="66.0" stroke="#21262d" stroke-width="1" stroke-dasharray="3 4"/>
+    <text x="44" y="70.0" text-anchor="end" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">12</text>
+
+    <!-- Area & Smooth Curve -->
+    <path d="M 56.0 214.0 C 68.9 214.0, 68.9 214.0, 81.7 214.0 C 94.6 214.0, 94.6 214.0, 107.5 214.0 C 120.3 214.0, 120.3 214.0, 133.2 214.0 C 146.1 214.0, 146.1 214.0, 158.9 214.0 C 171.8 214.0, 171.8 214.0, 184.7 214.0 C 197.5 214.0, 197.5 214.0, 210.4 214.0 C 223.3 214.0, 223.3 214.0, 236.1 214.0 C 249.0 214.0, 249.0 214.0, 261.9 214.0 C 274.7 214.0, 274.7 214.0, 287.6 214.0 C 300.5 214.0, 300.5 214.0, 313.3 214.0 C 326.2 214.0, 326.2 214.0, 339.1 214.0 C 351.9 214.0, 351.9 214.0, 364.8 214.0 C 377.7 214.0, 377.7 214.0, 390.5 214.0 C 403.4 214.0, 403.4 214.0, 416.3 214.0 C 429.1 214.0, 429.1 214.0, 442.0 214.0 C 454.9 214.0, 454.9 214.0, 467.7 214.0 C 480.6 214.0, 480.6 214.0, 493.5 214.0 C 506.3 214.0, 506.3 214.0, 519.2 214.0 C 532.1 214.0, 532.1 214.0, 544.9 214.0 C 557.8 214.0, 557.8 214.0, 570.7 214.0 C 583.5 214.0, 583.5 214.0, 596.4 214.0 C 609.3 214.0, 609.3 214.0, 622.1 214.0 C 635.0 214.0, 635.0 214.0, 647.9 214.0 C 660.7 214.0, 660.7 214.0, 673.6 214.0 C 686.5 214.0, 686.5 214.0, 699.3 214.0 C 712.2 214.0, 712.2 177.0, 725.1 177.0 C 737.9 177.0, 737.9 214.0, 750.8 214.0 C 763.7 214.0, 763.7 214.0, 776.5 214.0 C 789.4 214.0, 789.4 66.0, 802.3 66.0 C 815.1 66.0, 815.1 90.7, 828.0 90.7 L 828.0 214.0 L 56.0 214.0 Z" fill="url(#areaFill)"/>
+    <path d="M 56.0 214.0 C 68.9 214.0, 68.9 214.0, 81.7 214.0 C 94.6 214.0, 94.6 214.0, 107.5 214.0 C 120.3 214.0, 120.3 214.0, 133.2 214.0 C 146.1 214.0, 146.1 214.0, 158.9 214.0 C 171.8 214.0, 171.8 214.0, 184.7 214.0 C 197.5 214.0, 197.5 214.0, 210.4 214.0 C 223.3 214.0, 223.3 214.0, 236.1 214.0 C 249.0 214.0, 249.0 214.0, 261.9 214.0 C 274.7 214.0, 274.7 214.0, 287.6 214.0 C 300.5 214.0, 300.5 214.0, 313.3 214.0 C 326.2 214.0, 326.2 214.0, 339.1 214.0 C 351.9 214.0, 351.9 214.0, 364.8 214.0 C 377.7 214.0, 377.7 214.0, 390.5 214.0 C 403.4 214.0, 403.4 214.0, 416.3 214.0 C 429.1 214.0, 429.1 214.0, 442.0 214.0 C 454.9 214.0, 454.9 214.0, 467.7 214.0 C 480.6 214.0, 480.6 214.0, 493.5 214.0 C 506.3 214.0, 506.3 214.0, 519.2 214.0 C 532.1 214.0, 532.1 214.0, 544.9 214.0 C 557.8 214.0, 557.8 214.0, 570.7 214.0 C 583.5 214.0, 583.5 214.0, 596.4 214.0 C 609.3 214.0, 609.3 214.0, 622.1 214.0 C 635.0 214.0, 635.0 214.0, 647.9 214.0 C 660.7 214.0, 660.7 214.0, 673.6 214.0 C 686.5 214.0, 686.5 214.0, 699.3 214.0 C 712.2 214.0, 712.2 177.0, 725.1 177.0 C 737.9 177.0, 737.9 214.0, 750.8 214.0 C 763.7 214.0, 763.7 214.0, 776.5 214.0 C 789.4 214.0, 789.4 66.0, 802.3 66.0 C 815.1 66.0, 815.1 90.7, 828.0 90.7" fill="none" stroke="url(#lineStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Data points -->
+    <circle cx="56.0" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="81.7" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="107.5" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="133.2" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="158.9" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="184.7" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="210.4" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="236.1" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="261.9" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="287.6" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="313.3" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="339.1" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="364.8" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="390.5" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="416.3" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="442.0" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="467.7" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="493.5" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="519.2" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="544.9" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="570.7" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="596.4" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="622.1" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="647.9" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="673.6" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="699.3" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="725.1" cy="177.0" r="6" fill="#a78bfa" fill-opacity="0.22"/>
+    <circle cx="725.1" cy="177.0" r="3.2" fill="#a78bfa" stroke="#0d1117" stroke-width="1.4"/>
+    <circle cx="750.8" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="776.5" cy="214.0" r="1.8" fill="#38bdf8" fill-opacity="0.45"/>
+    <circle cx="802.3" cy="66.0" r="6" fill="#a78bfa" fill-opacity="0.22"/>
+    <circle cx="802.3" cy="66.0" r="3.2" fill="#a78bfa" stroke="#0d1117" stroke-width="1.4"/>
+    <circle cx="828.0" cy="90.7" r="6" fill="#a78bfa" fill-opacity="0.22"/>
+    <circle cx="828.0" cy="90.7" r="3.2" fill="#a78bfa" stroke="#0d1117" stroke-width="1.4"/>
+
+    <!-- X-axis labels -->
+    <text x="56.0" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Nov 22</text>
+    <text x="184.7" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Nov 27</text>
+    <text x="313.3" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dec 02</text>
+    <text x="442.0" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dec 07</text>
+    <text x="570.7" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dec 12</text>
+    <text x="699.3" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dec 17</text>
+    <text x="828.0" y="236.0" text-anchor="middle" fill="#6e7681" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Dec 22</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="259" rx="9.5" stroke="#30363d" stroke-width="1"/>
+</svg>

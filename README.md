@@ -66,7 +66,7 @@ philosophy:  "fast, uncluttered, zero bloat"
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lewynj&bg_color=0d1117&color=8b949e&line=38bdf8&point=a78bfa&area=true&area_color=1f6feb&border_color=30363d&radius=8&hide_title=false" alt="Activity Graph" width="100%" />
+  <img src="./assets/activity-graph.svg" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 <br />
